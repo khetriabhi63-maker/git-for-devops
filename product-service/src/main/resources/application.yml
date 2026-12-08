@@ -8,7 +8,7 @@ spring:
     name: product-service
   data:
     mongodb:
-      uri: ${MONGODB_URI:mongodb://localhost:27017/products_db}
+      uri: ${mongodb+srv://khetriabhi63_db_user:<db_password>@my-cluster1.pgrb0tr.mongodb.net/}
       database: products_db
   jackson:
     default-property-inclusion: non_null

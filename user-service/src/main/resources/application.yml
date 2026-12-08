@@ -8,7 +8,7 @@ spring:
     name: user-service
   data:
     mongodb:
-      uri: ${MONGODB_URI:mongodb://localhost:27017/users_db}
+      uri: ${mongodb+srv://khetriabhi63_db_user:<db_password>@my-cluster1.pgrb0tr.mongodb.net/}
       database: users_db
   jackson:
     default-property-inclusion: non_null
